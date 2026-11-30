@@ -1,10 +1,10 @@
 {
-    "version": "1.4.0",
+    "version": "1.4.1",
     "description": "一个用于简化从 Coomer 下载图像和视频的工具",
     "homepage": "https://emydevs.com",
     "license": "MIT",
-    "url": "https://github.com/Emy69/CoomerDL/releases/download/v1.4.0/CoomerDL-V1.4.0.zip",
-    "hash": "826904d8d1c65a35e8df802449b78adf1e8998afcb92a7e3eab599ee20084839",
+    "url": "https://github.com/Emy69/CoomerDL/releases/download/v1.4.1/CoomerDL-V1.4.1.zip",
+    "hash": "9e418b7e446cca3e8548b511b51867c0538371d83f73fee93f70e09ce8e6e024",
     "bin": "CoomerDL.exe",
     "persist": [
         "resources\\config\\cookies",
